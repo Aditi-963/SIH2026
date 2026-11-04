@@ -774,6 +774,10 @@ This project is intended for academic, research, and innovation purposes as part
 
 **Built with technology, data, and a mission to make extreme-weather intelligence more explainable and actionable.**
 
-⭐ **Star this repo if you find it useful!** ⭐
+### Team MeghRakshak
+**Parul Institute of Engineering & Technology · Parul University**
+**Smart India Hackathon 2026 · ISRO · Space Technology**
+
+ **Star this repo if you find it useful!** 
 
 </div>
