@@ -62,7 +62,7 @@ Modern AI weather models can generate highly accurate predictions, but their out
 
 They need to know:
 
-> **What is happening? Why is it happening? How confident are we? And what should we do next?**
+> **What is happening?? Why is it happening?? How confident are we? And what should we do next??**
 
 MeghRakshak addresses this gap by combining **Indian satellite observations, rainfall ground truth, machine learning, explainable AI, uncertainty estimation, and an operational decision-support layer** into one unified platform.
 
